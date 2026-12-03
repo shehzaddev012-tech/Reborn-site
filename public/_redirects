@@ -1,0 +1,3 @@
+# Netlify / Cloudflare Pages. Real 301 for /vatt; out/vatt/index.html is the fallback for other hosts.
+/vatt   https://vatt.trademint.online/   301
+/vatt/  https://vatt.trademint.online/   301

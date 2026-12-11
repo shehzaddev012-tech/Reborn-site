@@ -1,7 +1,7 @@
 /**
- * Stylised Vatt product visual, built in HTML/CSS (no screenshots).
+ * Stylised Sky Bridge product visual, built in HTML/CSS (no screenshots).
  * It illustrates the 9-digit ID + password panel, the Connect panel and the
- * red session bar. Digits are shown as empty slots on purpose: it is a
+ * "Session active" indicator with its Disconnect button. Digits are shown as empty slots on purpose: it is a
  * drawing, not a real ID.
  */
 function Slots({ count, groups = 3 }: { count: number; groups?: number }) {
@@ -23,7 +23,7 @@ export function VattVisual() {
   return (
     <div
       role="img"
-      aria-label="Illustration of the Vatt app: your 9-digit ID and password on the left, a Connect panel on the right, and the red session bar with a Disconnect button."
+      aria-label="Illustration of the Sky Bridge app: your 9-digit ID and password on the left, a Connect panel on the right, and the session indicator with its Disconnect button shown while someone is connected."
       className="relative mx-auto w-full max-w-xl"
     >
       {/* Session bar shown on the shared computer */}
@@ -39,7 +39,7 @@ export function VattVisual() {
           <span className="h-2.5 w-2.5 rounded-full bg-white/20" />
           <span className="h-2.5 w-2.5 rounded-full bg-white/20" />
           <span className="h-2.5 w-2.5 rounded-full bg-white/20" />
-          <span className="ml-3 text-xs font-medium tracking-wide text-white/60">Vatt</span>
+          <span className="ml-3 text-xs font-medium tracking-wide text-white/60">Sky Bridge</span>
         </div>
 
         <div className="grid gap-px bg-white/10 sm:grid-cols-2">

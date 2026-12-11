@@ -16,7 +16,7 @@ export default function PrivacyPage() {
     <LegalPage title="Privacy notice">
       <p>
         This notice explains what information {owner} (&ldquo;we&rdquo;) handles when you visit {site.url}. It covers
-        this website only. Vatt, our product, has its own privacy information on{" "}
+        this website only. Sky Bridge, our product, has its own privacy information on{" "}
         <a href={vattProduct.url}>{new URL(vattProduct.url).host}</a>.
       </p>
 

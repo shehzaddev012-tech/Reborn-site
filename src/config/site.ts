@@ -49,7 +49,7 @@ export const site = {
   // Used in the hero, metadata and Open Graph image.
   headline: "We rebuild everyday software to be simpler, faster and more honest.",
   description:
-    "Reborn builds practical, fast, privacy-respecting software. Our first product is Vatt, a fast, private remote desktop app.",
+    "Reborn builds practical, fast, privacy-respecting software. Our first product is Sky Bridge, a fast, private remote desktop app.",
 
   // TODO(owner): replace with a real, monitored inbox.
   contactEmail: "hello@trademint.online",
@@ -78,13 +78,13 @@ export const site = {
   products: [
     {
       slug: "vatt",
-      name: "Vatt",
+      name: "Sky Bridge",
       status: "live",
       statusLabel: "Live – Windows",
       platforms: "Windows · macOS & Linux coming soon",
       url: "https://vatt.trademint.online",
-      downloadUrl: "https://vatt.trademint.online/download/vatt.exe",
-      summary: "Fast, private remote desktop that also works for meetings.",
+      downloadUrl: "https://vatt.trademint.online/download/skybridge.exe",
+      summary: "Fast, private remote desktop that stays under your control.",
       hasPage: true,
       visible: true,
     },
@@ -92,20 +92,20 @@ export const site = {
 
   roadmap: [
     {
-      title: "Vatt for Windows",
+      title: "Sky Bridge for Windows",
       status: "live",
       statusLabel: "Live",
       description: "Windows 10 and 11. A single small app with no installer and no sign-up.",
       href: "https://vatt.trademint.online",
     },
     {
-      title: "Vatt for macOS",
+      title: "Sky Bridge for macOS",
       status: "soon",
       statusLabel: "Coming soon",
       description: "The same remote desktop, on the Mac.",
     },
     {
-      title: "Vatt for Linux",
+      title: "Sky Bridge for Linux",
       status: "soon",
       statusLabel: "Coming soon",
       description: "The same remote desktop, on Linux.",
@@ -119,20 +119,20 @@ export const site = {
   ] as RoadmapItem[],
 } as const;
 
-/** Vatt facts used across the site. Do not add claims that are not true. */
+/** Sky Bridge facts used across the site. Do not add claims that are not true. */
 export const vatt = {
-  name: "Vatt",
-  tagline: "Fast, private remote desktop that also works for meetings.",
+  name: "Sky Bridge",
+  tagline: "Fast, private remote desktop that stays under your control.",
   availability: "Available for Windows; macOS & Linux coming soon",
   operatingSystem: "Windows 10, Windows 11",
   benefits: [
     {
       title: "No installer, no sign-up",
-      body: "A single small app for Windows 10 and 11. Connect with a 9-digit ID and an auto-generated password.",
+      body: "A single small app for Windows 10 and 11. Connect with a 9-digit ID and the password you set yourself; it stays until you change it.",
     },
     {
       title: "Consent by default",
-      body: "The person at the shared computer approves each connection, and a red session bar with a Disconnect button is always on screen.",
+      body: "The person at the shared computer approves a viewer once and it is remembered after that. An emergency hotkey ends every session at once.",
     },
     {
       title: "End-to-end encrypted",
@@ -140,13 +140,13 @@ export const vatt = {
     },
     {
       title: "Meeting mode",
-      body: "Hear a Zoom, Teams or Meet call on the remote computer, speak into it with your microphone, and appear with your own camera.",
+      body: "Hear a Zoom, Teams or Meet call on the remote computer and speak into it with your microphone.",
     },
   ],
   details: [
     "Built to stay responsive on slow internet, with sharp, pixel-perfect full screen.",
     "Meeting mode lets you hear a Zoom, Teams or Meet call running on the remote computer and speak into it with your own microphone.",
-    "On Windows 11 you can also appear in the call with your own camera, shown as “Vatt Camera”.",
+    "Approve a viewer once and it connects again without asking; remove it any time. A configurable emergency hotkey (Ctrl+Shift+F12) ends every session immediately.",
   ],
 } as const;
 

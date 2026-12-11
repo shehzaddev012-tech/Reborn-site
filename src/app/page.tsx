@@ -30,7 +30,7 @@ export default function HomePage() {
             </p>
             <div className="rise rise-2 mt-9 flex flex-wrap gap-3">
               <Button href={vattProduct.url}>
-                Meet Vatt, our first product <Arrow />
+                Meet Sky Bridge, our first product <Arrow />
               </Button>
               <Button href="/about/" variant="secondary">
                 About us
@@ -101,7 +101,7 @@ export default function HomePage() {
           <div className="max-w-xl">
             <h2 className="font-display text-3xl font-semibold sm:text-4xl">Talk to us.</h2>
             <p className="mt-3 text-lg leading-relaxed text-muted">
-              Questions, feedback on Vatt, or an idea for a tool that deserves a rebuild. We read every message.
+              Questions, feedback on Sky Bridge, or an idea for a tool that deserves a rebuild. We read every message.
             </p>
           </div>
           <Button href="/contact/">

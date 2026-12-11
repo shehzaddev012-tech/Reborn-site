@@ -62,7 +62,7 @@ export function ogImage() {
         </div>
         <div style={{ display: "flex", alignItems: "center", gap: 14, fontSize: 28, color: "#57564f" }}>
           <div style={{ width: 14, height: 14, borderRadius: 7, background: "#f2a316" }} />
-          First product: Vatt, fast and private remote desktop
+          First product: Sky Bridge, fast and private remote desktop
         </div>
       </div>
     ),

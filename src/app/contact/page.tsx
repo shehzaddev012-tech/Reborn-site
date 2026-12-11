@@ -29,9 +29,9 @@ export default function ContactPage() {
               </a>
             </div>
             <div>
-              <h2 className="font-semibold">Help with Vatt</h2>
+              <h2 className="font-semibold">Help with Sky Bridge</h2>
               <p className="mt-1 leading-relaxed text-muted">
-                Guides and downloads for Vatt are on{" "}
+                Guides and downloads for Sky Bridge are on{" "}
                 <a href={vattProduct.url} className="text-accent hover:underline">
                   {new URL(vattProduct.url).host}
                 </a>

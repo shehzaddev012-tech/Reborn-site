@@ -1,7 +1,7 @@
 import { site, vatt, vattProduct } from "@/config/site";
 import { JsonLd } from "./ui";
 
-/** SoftwareApplication entry for Vatt. Only facts from config; no ratings or prices. */
+/** SoftwareApplication entry for Sky Bridge. Only facts from config; no ratings or prices. */
 export function VattAppJsonLd() {
   return (
     <JsonLd

@@ -1,6 +1,6 @@
 @import "tailwindcss";
 
-/* Palette: warm neutrals with one accent (deep teal). Vatt keeps its own amber. */
+/* Palette: warm neutrals with one accent (deep teal). Sky Bridge keeps its own sky blue. */
 :root {
   --bg: #f7f6f2;
   --surface: #ffffff;
@@ -12,9 +12,9 @@
   --accent-hover: #08574b;
   --accent-fg: #ffffff;
   --accent-soft: #dcede7;
-  --vatt: #f2a316;
-  --vatt-ink: #0d0d0f;
-  --vatt-ink-2: #1a1a1f;
+  --vatt: #2f6fed;
+  --vatt-ink: #0b1630;
+  --vatt-ink-2: #15254a;
   color-scheme: light;
 }
 

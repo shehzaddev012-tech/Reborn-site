@@ -43,21 +43,17 @@ export function RebornLogo({ className = "" }: { className?: string }) {
 }
 
 /**
- * Stand-in Vatt mark (a "V" charged like a spark). The Vatt product site owns
- * the canonical Vatt brand; swap this SVG for its icon when it is final.
+ * The Sky Bridge product mark: a white bridge arch over its deck, under a small amber sun,
+ * on the product's sky-blue tile. The same drawing as the product site's icon.
  */
 export function VattMark({ className = "h-10 w-10" }: { className?: string }) {
   return (
     <svg viewBox="0 0 32 32" className={className} aria-hidden="true" fill="none">
-      <rect width="32" height="32" rx="8" fill="var(--vatt-ink)" />
-      <path
-        d="M8 9l8 15 8-15"
-        stroke="var(--vatt)"
-        strokeWidth="3.4"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-      />
-      <circle cx="16" cy="8" r="2" fill="var(--vatt)" />
+      <rect width="32" height="32" rx="8" fill="var(--vatt)" />
+      <path d="M5 23 Q16 7 27 23" stroke="#fff" strokeWidth="3.2" strokeLinecap="round" />
+      <path d="M4.5 23.6 H27.5" stroke="#fff" strokeWidth="3" strokeLinecap="round" />
+      <path d="M10.5 17 V23 M16 15 V23 M21.5 17 V23" stroke="#fff" strokeWidth="1.1" />
+      <circle cx="24.5" cy="8.5" r="2.3" fill="#ffb224" />
     </svg>
   );
 }

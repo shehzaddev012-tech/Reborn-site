@@ -7,7 +7,7 @@ import { Arrow, Button, Container, StatusBadge } from "@/components/ui";
 import { pageMetadata } from "@/lib/content";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Vatt",
+  title: "Sky Bridge",
   description: `${vatt.tagline} Made by ${site.company}. ${vatt.availability}.`,
   path: "/products/vatt/",
 });
@@ -26,7 +26,7 @@ export default function VattSummaryPage() {
             </li>
             <li aria-hidden="true">/</li>
             <li aria-current="page" className="text-fg">
-              Vatt
+              Sky Bridge
             </li>
           </ol>
         </nav>
@@ -42,7 +42,7 @@ export default function VattSummaryPage() {
             </div>
             <p className="mt-5 text-xl leading-snug">{vatt.tagline}</p>
             <p className="mt-4 leading-relaxed text-muted">
-              Vatt is {site.company}&rsquo;s first product: remote desktop for Windows 10 and 11 as a single small
+              Sky Bridge is {site.company}&rsquo;s first product: remote desktop for Windows 10 and 11 as a single small
               app, with no installer and no sign-up. macOS and Linux are coming soon.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
@@ -81,7 +81,7 @@ export default function VattSummaryPage() {
           ))}
         </ul>
         <p className="mt-10 text-muted">
-          Everything else about Vatt, including help and downloads, lives on its own site:{" "}
+          Everything else about Sky Bridge, including help and downloads, lives on its own site:{" "}
           <a href={vattProduct.url} className="font-medium text-accent hover:underline">
             {host}
           </a>

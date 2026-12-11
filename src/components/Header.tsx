@@ -10,8 +10,8 @@ function VattPill({ className = "" }: { className?: string }) {
       className={`inline-flex items-center gap-2 rounded-full bg-vatt-ink px-3.5 py-1.5 text-sm font-medium text-white ring-1 ring-white/10 transition-colors hover:bg-vatt-ink-2 ${className}`}
     >
       <span className="live-dot h-2 w-2 rounded-full bg-vatt" aria-hidden="true" />
-      Vatt
-      <span className="sr-only"> (opens the Vatt product site)</span>
+      Sky Bridge
+      <span className="sr-only"> (opens the Sky Bridge product site)</span>
     </a>
   );
 }

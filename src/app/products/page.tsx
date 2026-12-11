@@ -7,7 +7,7 @@ import { pageMetadata, visibleProducts } from "@/lib/content";
 
 export const metadata: Metadata = pageMetadata({
   title: "Products",
-  description: `Software made by ${site.company}. Vatt, a fast, private remote desktop app, is our first product.`,
+  description: `Software made by ${site.company}. Sky Bridge, a fast, private remote desktop app, is our first product.`,
   path: "/products/",
 });
 
@@ -16,7 +16,7 @@ export default function ProductsPage() {
   return (
     <>
       <PageIntro eyebrow="Products" title="What we make.">
-        <p>Each product does one job well. Vatt is the first.</p>
+        <p>Each product does one job well. Sky Bridge is the first.</p>
       </PageIntro>
 
       <Container className="pt-14">

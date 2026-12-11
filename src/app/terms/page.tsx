@@ -15,7 +15,7 @@ export default function TermsPage() {
     <LegalPage title="Terms of use">
       <p>
         These terms apply to your use of the {site.company} website at {site.url}, run by {owner}. By using the
-        site you agree to them. The use of Vatt is covered by the terms published on{" "}
+        site you agree to them. The use of Sky Bridge is covered by the terms published on{" "}
         <a href={vattProduct.url}>{new URL(vattProduct.url).host}</a>.
       </p>
 
@@ -28,7 +28,7 @@ export default function TermsPage() {
       <h2>Content</h2>
       <p>
         We try to keep the information here accurate and current, but it is provided &ldquo;as is&rdquo;. Product
-        details may change as the products develop. The {site.company} and Vatt names and logos belong to {owner}.
+        details may change as the products develop. The {site.company} and Sky Bridge names and logos belong to {owner}.
       </p>
 
       <h2>Links to other sites</h2>

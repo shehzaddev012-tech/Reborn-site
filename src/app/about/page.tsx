@@ -34,7 +34,7 @@ export default function AboutPage() {
               </p>
               <p>
                 We started {site.company} to rebuild tools like these from the ground up. Our first product is
-                Vatt, a remote desktop app for Windows that runs as a single small app, with no installer and no
+                Sky Bridge, a remote desktop app for Windows that runs as a single small app, with no installer and no
                 sign-up, and asks the person at the shared computer before anyone connects.
               </p>
             </div>
@@ -50,7 +50,7 @@ export default function AboutPage() {
             </p>
             <div className="mt-6">
               <Button href={vattProduct.url} variant="secondary">
-                See Vatt <Arrow />
+                See Sky Bridge <Arrow />
               </Button>
             </div>
           </section>

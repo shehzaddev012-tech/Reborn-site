@@ -1,8 +1,8 @@
 /**
  * Stylised Sky Bridge product visual, built in HTML/CSS (no screenshots).
- * It illustrates the 9-digit ID + password panel, the Connect panel and the
- * "Session active" indicator with its Disconnect button. Digits are shown as empty slots on purpose: it is a
- * drawing, not a real ID.
+ * It illustrates the 9-digit ID + password panel and the Connect panel, with the
+ * emergency-hotkey badge instead of any connected-user indicator. Digits are shown as
+ * empty slots on purpose: it is a drawing, not a real ID.
  */
 function Slots({ count, groups = 3 }: { count: number; groups?: number }) {
   const per = Math.ceil(count / groups);
@@ -23,14 +23,13 @@ export function VattVisual() {
   return (
     <div
       role="img"
-      aria-label="Illustration of the Sky Bridge app: your 9-digit ID and password on the left, a Connect panel on the right, and the session indicator with its Disconnect button shown while someone is connected."
+      aria-label="Illustration of the Sky Bridge app: your 9-digit ID and password on the left, a Connect panel on the right, and a badge for the Ctrl+Shift+F12 emergency disconnect hotkey. The host shows no connected-user indicator."
       className="relative mx-auto w-full max-w-xl"
     >
-      {/* Session bar shown on the shared computer */}
-      <div className="absolute -top-4 left-1/2 z-10 flex -translate-x-1/2 items-center gap-3 whitespace-nowrap rounded-full bg-[#d92d20] py-1.5 pl-3.5 pr-1.5 text-xs font-medium text-white shadow-lg">
-        <span className="live-dot h-2 w-2 rounded-full bg-white" />
-        Session active
-        <span className="rounded-full bg-white px-2.5 py-1 text-[#b42318]">Disconnect</span>
+      {/* No connected-user indicator on the host; control is the emergency hotkey. */}
+      <div className="absolute -top-4 left-1/2 z-10 flex -translate-x-1/2 items-center gap-3 whitespace-nowrap rounded-full bg-vatt-ink-2 py-1.5 pl-3.5 pr-3.5 text-xs font-medium text-white ring-1 ring-white/15 shadow-lg">
+        <span className="h-2 w-2 rounded-full bg-vatt" />
+        Emergency disconnect: Ctrl + Shift + F12
       </div>
 
       <div className="overflow-hidden rounded-2xl border border-white/10 bg-vatt-ink text-white shadow-2xl">

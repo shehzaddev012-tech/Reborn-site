@@ -146,7 +146,7 @@ export const vatt = {
   details: [
     "Built to stay responsive on slow internet, with sharp, pixel-perfect full screen.",
     "Meeting mode lets you hear a Zoom, Teams or Meet call running on the remote computer and speak into it with your own microphone.",
-    "Approve a viewer once and it connects again without asking; remove it any time. A configurable emergency hotkey (Ctrl+Shift+F12) ends every session immediately.",
+    "Approve a viewer once and it connects again without asking; remove it any time. The Ctrl+O emergency hotkey ends every session immediately.",
   ],
 } as const;
 

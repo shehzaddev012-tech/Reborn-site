@@ -23,13 +23,13 @@ export function VattVisual() {
   return (
     <div
       role="img"
-      aria-label="Illustration of the Sky Bridge app: your 9-digit ID and password on the left, a Connect panel on the right, and a badge for the Ctrl+Shift+F12 emergency disconnect hotkey. The host shows no connected-user indicator."
+      aria-label="Illustration of the Sky Bridge app: your 9-digit ID and password on the left, a Connect panel on the right, and a badge for the Ctrl+O emergency disconnect hotkey. The host shows no connected-user indicator."
       className="relative mx-auto w-full max-w-xl"
     >
       {/* No connected-user indicator on the host; control is the emergency hotkey. */}
       <div className="absolute -top-4 left-1/2 z-10 flex -translate-x-1/2 items-center gap-3 whitespace-nowrap rounded-full bg-vatt-ink-2 py-1.5 pl-3.5 pr-3.5 text-xs font-medium text-white ring-1 ring-white/15 shadow-lg">
         <span className="h-2 w-2 rounded-full bg-vatt" />
-        Emergency disconnect: Ctrl + Shift + F12
+        Emergency disconnect: Ctrl + O
       </div>
 
       <div className="overflow-hidden rounded-2xl border border-white/10 bg-vatt-ink text-white shadow-2xl">
